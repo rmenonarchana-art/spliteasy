@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>SplitEasy — Shared expenses, sorted</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="#"><span class="logo">↗</span> SplitEasy</a><span class="pill">Week 1 · Frontend</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">YOUR GROUP</p><h1>Shared expenses,<br><em>sorted out.</em></h1><p class="muted">Keep track of who paid, who owes, and settle up without the awkward math.</p></div><div class="summary"><p>Total group spending</p><strong id="total">₹0.00</strong><div class="summary-foot"><span id="expense-count">0 expenses</span><span id="member-count">0 friends</span></div></div></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">THE CREW</p><h2>Your group</h2></div></div><div id="members" class="members"></div><form id="member-form" class="inline-form"><input id="member-name" placeholder="Add a friend's name" maxlength="40" required><button class="btn secondary">Add friend</button></form><p class="hint">Expenses are split equally among everyone in the group.</p></section>
+<section class="grid">
+<div class="panel"><p class="eyebrow">NEW ENTRY</p><h2>Add an expense</h2><form id="expense-form" class="stack"><label>What was it for?<input id="description" placeholder="e.g. Dinner, groceries, taxi" maxlength="100" required></label><label>Amount (₹)<input id="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></label><label>Who paid?<select id="payer" required></select></label><button class="btn">Add expense <span>＋</span></button></form></div>
+<div class="panel"><div class="section-head"><div><p class="eyebrow">THE BREAKDOWN</p><h2>Expenses</h2></div><span id="expense-badge" class="count">0</span></div><div id="expenses" class="list empty">Add your first expense to get started.</div></div>
+</section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">SETTLE UP</p><h2>Balances</h2></div><span class="count">Live</span></div><p class="hint">Positive balances are owed money; negative balances mean they owe.</p><div id="balances" class="balance-list"></div><div class="settlements"><h3>Suggested repayments</h3><div id="settlements" class="list empty">Everyone is settled up.</div></div></section>
+<footer>SplitEasy · A simple way to split the bill <span>Week 1 prototype · Stored in this browser</span></footer>
+</main><div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+</body></html>
